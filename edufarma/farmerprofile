@@ -1,0 +1,61 @@
+{
+  "name": "FarmerProfile",
+  "type": "object",
+  "properties": {
+    "phone": {
+      "type": "string",
+      "description": "Phone number of the farmer"
+    },
+    "name": {
+      "type": "string",
+      "description": "Name of the farmer"
+    },
+    "soil_type": {
+      "type": "string",
+      "enum": [
+        "clay",
+        "sandy",
+        "loamy",
+        "red",
+        "black",
+        "alluvial"
+      ],
+      "description": "Type of soil"
+    },
+    "land_size": {
+      "type": "number",
+      "description": "Land size in acres"
+    },
+    "city": {
+      "type": "string",
+      "description": "City or village name"
+    },
+    "crop": {
+      "type": "string",
+      "description": "Current crop being grown"
+    },
+    "language": {
+      "type": "string",
+      "enum": [
+        "hindi",
+        "english",
+        "tamil",
+        "telugu",
+        "kannada",
+        "marathi",
+        "gujarati",
+        "bengali",
+        "punjabi",
+        "malayalam"
+      ],
+      "default": "hindi",
+      "description": "Preferred language"
+    }
+  },
+  "required": [
+    "phone",
+    "soil_type",
+    "land_size",
+    "city"
+  ]
+}
